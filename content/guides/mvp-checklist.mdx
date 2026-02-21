@@ -1,0 +1,46 @@
+---
+title: 신규 에셋 추가 체크리스트
+description: 확장 단계에서 일관성 있게 문서를 추가하는 기준입니다.
+---
+
+## 신규 에셋 추가 체크리스트
+
+## 1) 문서 파일 생성
+
+- 경로: `content/assets/<category>/<asset-slug>.mdx`
+- 카테고리 키: `avatar-utility | world-utility | avatar-asset | world-asset`
+
+## 2) frontmatter 작성
+
+필수 항목:
+
+1. `title`
+2. `description`
+3. `category`
+4. `boothUrl`
+5. `status`
+6. `updatedAt`
+7. `tags`
+8. `thumbnail`
+
+## 3) 표준 7개 섹션 확인
+
+1. 소개
+2. 핵심 기능
+3. 설치 방법
+4. 사용법
+5. FAQ
+6. 업데이트 노트
+7. 지원/문의 링크
+
+## 4) 이미지 배치
+
+- 경로: `public/images/assets/<asset-slug>/...`
+- 파일명: 의미 기반(`workflow-step-1.png`)
+- 모든 이미지에 alt 텍스트 작성
+
+## 5) 검증
+
+1. `pnpm exec tsc --noEmit`
+2. `pnpm run build`
+3. 홈 카드 렌더/링크/모바일 레이아웃 확인

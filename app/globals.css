@@ -1,0 +1,20 @@
+@import 'nextra-theme-docs/style.css';
+
+:root {
+  --oci-accent: #0f766e;
+  --oci-surface: #f4f7f6;
+}
+
+html,
+body {
+  background: linear-gradient(180deg, #fbfdfc 0%, var(--oci-surface) 100%);
+}
+
+a {
+  text-decoration-thickness: 0.08em;
+}
+
+.nx-text-primary-600,
+.nx-text-primary-500 {
+  color: var(--oci-accent) !important;
+}
